@@ -1,5 +1,7 @@
 # Attend Ease - Automated Attendance & Payroll System
 
+Live Demo - https://seed-attend-ease.netlify.app/
+
 A comprehensive full-stack web application for automating attendance tracking, leave management, and payroll processing.
 
 ## 🚀 Tech Stack
